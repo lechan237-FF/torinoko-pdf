@@ -1,0 +1,25 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@tauri-apps/api/core": [
+        "./tests/shims/tauri-core.ts"
+      ],
+      "@tauri-apps/plugin-dialog": [
+        "./tests/shims/tauri-dialog.ts"
+      ],
+      "@tauri-apps/api/webview": [
+        "./tests/shims/tauri-webview.ts"
+      ],
+      "tesseract.js": [
+        "./tests/shims/tesseract.ts"
+      ],
+      "@tauri-apps/api/window": [
+        "./tests/shims/tauri-window.ts"
+      ]
+    }
+  },
+  "include": [
+    "src/lib"
+  ]
+}

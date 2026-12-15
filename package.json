@@ -1,0 +1,46 @@
+{
+  "name": "torinoko-pdf",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Torinoko PDF - offline PDF viewer and editor for Windows",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "fetch-assets": "node scripts/fetch-assets.mjs",
+    "dev": "node scripts/build.mjs --dev --watch",
+    "build": "node scripts/build.mjs",
+    "tauri": "tauri",
+    "app:dev": "tauri dev",
+    "app:build": "tauri build",
+    "typecheck": "tsc -p tsconfig.json",
+    "licenses": "node scripts/gen-licenses.mjs",
+    "test:unit": "node --import tsx --test tests/unit/lib.test.ts tests/unit/smoke.test.ts",
+    "test:e2e": "node scripts/build.mjs --test-shims && node tests/e2e/ui.test.mjs",
+    "test": "npm run test:unit && npm run test:e2e"
+  },
+  "dependencies": {
+    "@pdf-lib/standard-fonts": "1.0.0",
+    "@tauri-apps/api": "^2.0.0",
+    "@tauri-apps/plugin-dialog": "^2.0.0",
+    "jszip": "3.10.1",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.2.108",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tesseract.js": "5.1.1",
+    "tesseract.js-core": "5.1.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "esbuild": "^0.28.0",
+    "playwright": "^1.50.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
