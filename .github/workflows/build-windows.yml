@@ -54,8 +54,9 @@ jobs:
         run: npm run fetch-assets
       - name: Rust license report
         working-directory: src-tauri
+        continue-on-error: true
         run: |
-          cargo install cargo-about --locked
+          cargo install cargo-about --locked --features cli
           cargo about generate about.hbs -o rust-licenses.html
       - name: Rust dependency audit
         working-directory: src-tauri
