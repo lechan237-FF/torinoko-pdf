@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Rust crates - third party licenses</title>
+<style>body{font-family:sans-serif;max-width:900px;margin:2em auto}pre{white-space:pre-wrap;background:#f5f5f5;padding:1em}</style></head>
+<body>
+<h1>Third-party Rust crates used by Torinoko PDF</h1>
+<ul>{{#each overview}}<li>{{name}} ({{count}})</li>{{/each}}</ul>
+{{#each licenses}}
+<h2>{{name}}</h2>
+<p>Used by: {{#each used_by}}{{crate.name}} {{crate.version}}{{#unless @last}}, {{/unless}}{{/each}}</p>
+<pre>{{text}}</pre>
+{{/each}}
+</body></html>
