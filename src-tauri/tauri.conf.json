@@ -29,7 +29,7 @@
   },
   "bundle": {
     "active": true,
-    "targets": ["nsis", "msi"],
+    "targets": ["nsis"],
     "publisher": "Torinoko PDF contributors",
     "copyright": "Copyright (c) 2026 Torinoko PDF contributors. MIT License.",
     "category": "Productivity",
