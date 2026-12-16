@@ -58,9 +58,6 @@
         "installMode": "currentUser",
         "languages": ["Japanese", "English"],
         "displayLanguageSelector": false
-      },
-      "wix": {
-        "language": ["ja-JP", "en-US"]
       }
     }
   }
